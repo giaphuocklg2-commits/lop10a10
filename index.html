@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f3e9">
+  <title>Chúng mình là 10A10</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#overview">Bỏ qua trang bìa</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <nav class="navigator" aria-label="Điều hướng slide">
+    <img src="assets/logo-10a10.png" alt="" aria-hidden="true">
+    <div class="nav-counter"><b id="currentSlide">01</b><span>/</span><span id="totalSlides">13</span></div>
+    <div class="nav-controls"><button id="prevSlide" aria-label="Slide trước">↑</button><button id="nextSlide" aria-label="Slide tiếp theo">↓</button></div>
+  </nav>
+  <main id="presentation">
+    <section class="slide cover is-active" data-label="Trang bìa" tabindex="-1">
+      <div class="cover-copy anim intro-1"><p class="eyebrow">Meet our class</p><h1>Chúng mình là<br><em>10A10</em></h1><p class="cover-subtitle"><span id="coverCount">40</span> thành viên · 40 màu sắc · Một tập thể</p><p class="lead">Mỗi người một cá tính, cùng nhau tạo nên 10A10.</p></div>
+      <div class="cover-logo anim intro-2"><span class="logo-ring"></span><img src="assets/logo-10a10.png" alt="Logo lớp 10A10"></div>
+      <p class="scroll-note anim intro-3">Cuộn để gặp từng thành viên <b>↓</b></p><span class="corner-line" aria-hidden="true"></span>
+    </section>
+    <section class="slide overview" id="overview" data-label="Tổng quan" tabindex="-1">
+      <header class="section-head anim intro-1"><p class="eyebrow">About us · 10A10</p><h2>Một tập thể,<br><em>nhiều cá tính.</em></h2></header>
+      <div class="overview-counts anim intro-2"><div><strong id="overviewCount">40</strong><span>thành viên</span></div><div><strong>12</strong><span>tháng sinh</span></div><div><strong>01</strong><span>tập thể</span></div></div>
+      <div class="values anim intro-3" aria-label="Ba giá trị của lớp">
+        <div class="value unity"><svg viewBox="0 0 180 80" aria-hidden="true"><circle cx="24" cy="40" r="8"/><circle cx="90" cy="18" r="8"/><circle cx="156" cy="40" r="8"/><path d="M31 37L82 21M98 21l51 16M32 44h116"/></svg><h3>Đoàn kết</h3></div>
+        <div class="value happiness"><span class="heart" aria-hidden="true">♡</span><h3>Hạnh phúc</h3></div>
+        <div class="value responsibility"><svg viewBox="0 0 80 90" aria-hidden="true"><path d="M40 5L70 17v26c0 20-13 34-30 42C23 77 10 63 10 43V17z"/><path d="M25 43l10 10 20-23"/></svg><h3>Trách nhiệm</h3></div>
+      </div><p class="side-word" aria-hidden="true">TOGETHER</p>
+    </section>
+    <div id="memberSlides"></div>
+    <section class="slide closing" data-label="Kết" tabindex="-1">
+      <div class="closing-top anim intro-1"><img src="assets/logo-10a10.png" alt="Logo lớp 10A10"><div><p class="eyebrow">Our class · Our story</p><h2>Đó là <em>10A10</em></h2></div></div>
+      <p class="closing-message anim intro-2"><span id="closingCount">40</span> thành viên, 40 câu chuyện — cùng tạo nên một tập thể đoàn kết, hạnh phúc và trách nhiệm.</p>
+      <div id="nameWall" class="name-wall anim intro-3" aria-label="Danh sách thành viên"></div>
+      <footer class="closing-footer anim intro-4"><strong>ĐOÀN KẾT · HẠNH PHÚC · TRÁCH NHIỆM</strong><span>10A10 — Niên khóa của chúng ta</span><button id="restart" aria-label="Xem lại từ đầu">Xem lại ↑</button></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
